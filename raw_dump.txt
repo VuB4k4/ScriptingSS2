@@ -1,0 +1,5 @@
+ID:001 | User:admin | Pass:supersecret123 | Role:Root
+ID:002 | User:kaito | Pass:kid1412 | Role:User
+ID:003 | User:guest | Pass:123456 | Role:Guest
+ID:004 | User:boss | Pass:money$$$ | Role:Admin
+ID:005 | User:test | Pass:qwerty | Role:Tester
